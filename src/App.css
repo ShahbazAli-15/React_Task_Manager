@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+}
+#root {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+h1 {
+  text-align: center;
+  color: #1e293b;
+}
+p {
+  color: #64748b;
+}
+input[type="text"] {
+  padding: 12px;
+  width: 250px;
+  border-radius: 6px;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
+button:hover {
+  opacity: 0.85;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  background: white;
+  padding: 12px;
+  border-radius: 6px;
+}
+.container {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.stats-container{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+.stat-card {
+  background: #f1f5f9;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+}
+.stat-card h3 {
+  font-size: 26px;
+  color: #2563eb;
+  margin: 5px 0;
+}
+.stat-card p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+@media (max-width: 600px) {
+  #root {
+    padding: 15px 10px;
+  }
+  .container {
+    padding: 20px 15px;
+  }
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+  input[type="text"] {
+    width: 100%;
+  }
+}
+.task-input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+.task-input-container input {
+  flex: 1;
+  width: auto;
+}
+.task-input-container button {
+  margin: 0;
+  white-space: nowrap;
+}
+.filter-container {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+.filter-container button {
+  margin: 0;
+  flex: 1;
+}
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  background: #f8fafc;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  transition: background 0.2s ease, transform 0.2s ease;
+  flex-wrap: wrap;
+}
+li span {
+  flex: 1;
+  font-size: 15px;
+  color: #1e293b;
+  overflow-wrap: anywhere;
+}
+li button {
+  margin: 0;
+  flex-shrink: 0;
+  padding: 8px 8px;
+  width: 55px;
+}
+li button:first-of-type {
+  background: #2563eb;
+}
+li button:last-of-type {
+  background: #dc2626;
+}
+.clear-all-btn {
+  background: #dc2626;
+  margin-top: 15px;
+}
+.clear-all-btn:hover {
+  background: #b91c1c;
+}
+li:hover {
+  background: #e2e8f0;
+  transform: translateY(-2px);
+}
+li input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+.header p {
+  font-size: 15px;
+  color: #64748b
+}
